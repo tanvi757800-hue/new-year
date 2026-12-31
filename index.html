@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bubu ❤️ Adu | Happy New Year 2027</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #ffe5ee;
+    color: #c2185b;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.slide {
+    display: none;
+    min-height: 100vh;
+    padding: 40px 18px 100px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(135deg,#ffe1ec,#ffc1d6,#fff0f5);
+}
+
+.slide.active {
+    display: flex;
+    animation: appear .7s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+h1 {
+    font-size: clamp(30px,6vw,48px);
+    margin: 20px 0;
+}
+
+h2 {
+    margin: 15px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+button {
+    background: #ff4081;
+    color: white;
+    border: none;
+    padding: 13px 24px;
+    margin: 10px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #ff9fbd;
+    transition: .3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    background: #e91e63;
+}
+
+.card {
+    background: rgba(255,255,255,.88);
+    padding: 25px;
+    margin: 15px;
+    max-width: 650px;
+    width: 95%;
+    border-radius: 25px;
+    box-shadow: 0 5px 25px #f5a5c1;
+}
+
+.emoji {
+    font-size: 65px;
+    margin: 15px;
+}
+
+.big-heart {
+    font-size: 90px;
+    animation: heartbeat 1.2s infinite;
+}
+
+@keyframes heartbeat {
+    0%,100% {transform:scale(1);}
+    50% {transform:scale(1.2);}
+}
+
+.navigation {
+    margin-top: 25px;
+}
+
+.counter {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+.love-letter {
+    display: none;
+    background: #fff8fa;
+    border: 3px dashed #ff8eaf;
+    padding: 25px;
+    border-radius: 20px;
+    max-width: 650px;
+    margin: 20px;
+}
+
+.love-letter.show {
+    display: block;
+    animation: appear .5s ease;
+}
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    font-size: 25px;
+    animation: float 7s linear forwards;
+    pointer-events: none;
+    z-index: 10;
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.bubu-img {
+    width: 240px;
+    max-width: 85%;
+    border-radius: 25px;
+    margin: 15px;
+}
+
+.final {
+    background: linear-gradient(135deg,#ffb6ce,#ff6f9c);
+}
+
+#reasons {
+    max-width: 650px;
+}
+
+footer {
+    background: #ffb6ce;
+    padding: 25px;
+}
+
+@media(max-width:500px) {
+    .card {
+        padding: 18px;
+    }
+
+    button {
+        padding: 12px 18px;
+    }
+}
+
+
+.photo-gallery { width:min(100%,1000px); display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:16px; margin:20px auto; padding:10px; }
+.photo-card { background:#fff8fb; padding:10px; border:3px solid #ff9fbd; border-radius:22px; box-shadow:0 6px 18px #f5a5c1; overflow:hidden; }
+.photo-card img { width:100%; height:210px; object-fit:cover; border-radius:15px; display:block; transition:transform .35s; }
+.photo-card img:hover { transform:scale(1.06); }
+.gallery-note { background:#fff8fa; border-radius:18px; padding:12px 18px; margin:12px; }
+
+</style>
+</head>
+
+<body>
+
+
+<!-- SLIDE 1: WELCOME -->
+
+<section class="slide active">
+
+<div class="big-heart">❤️</div>
+
+<h1>Happy New Year 2027!</h1>
+
+<h2>My Sweet Aduuu 🥹💗</h2>
+
+<div class="emoji">🧸 💕 🐼</div>
+
+<div class="card">
+
+<p>
+Heyyyyy My Aduuu! ❤️
+
+Welcome to your little surprise.
+
+I made this website with lots
+and lots of love, only for you.
+
+Every page has a little piece
+of my heart.
+
+So get ready, my Dudu!
+
+Your Bubu has something special
+for you. 🥺💋
+</p>
+
+</div>
+
+<button onclick="nextSlide()">
+Start Our Love Story ➜ 💗
+</button>
+
+<div class="counter"></div>
+
+</section>
+
+
+<!-- SLIDE 2: BUBU DUDU -->
+
+<section class="slide">
+
+<h1>My Bubu & My Adu 🧸❤️</h1>
+
+<div class="emoji">🧸💕🐼</div>
+
+<img
+class="bubu-img"
+src="images/memory1.jpeg"
+alt="Bubu and Dudu hugging"
+onerror="this.style.display='none'"
+>
+
+<div class="card">
+
+<h2>Our Little Love Story 💗</h2>
+
+<p>
+I am your Bubu and you are my Adu.
+
+Just like Bubu and Dudu,
+I want us to stay together.
+
+Through silly fights,
+cute arguments,
+endless laughter
+and beautiful memories.
+
+I want to annoy you,
+make you smile,
+hug you tightly
+and love you endlessly.
+
+You are my favourite human.
+
+Your Bubu loves you! 🥹❤️
+</p>
+
+</div>
+
+<div class="navigation">
+
+<button onclick="previousSlide()">⬅ Previous</button>
+
+<button onclick="nextSlide()">Next Surprise ➜</button>
+
+</div>
+
+<div class="counter"></div>
+
+</section>
+
+
+<!-- SLIDE: OUR PHOTO MEMORIES -->
+<section class="slide">
+<h1>Our Little Memories, Aduuu! 📸❤️</h1>
+<p>Every picture holds a little piece of my heart. Love, your Bubu. 💗</p>
+<div class="photo-gallery">
+<div class="photo-card"><img src="images/memory1.jpeg" alt="Our memory 1" loading="lazy"><p>Memory 1 💕</p></div>
+<div class="photo-card"><img src="images/memory2.jpeg" alt="Our memory 2" loading="lazy"><p>Memory 2 💕</p></div>
+<div class="photo-card"><img src="images/memory3.jpeg" alt="Our memory 3" loading="lazy"><p>Memory 3 💕</p></div>
+<div class="photo-card"><img src="images/memory4.jpeg" alt="Our memory 4" loading="lazy"><p>Memory 4 💕</p></div>
+<div class="photo-card"><img src="images/memory5.jpeg" alt="Our memory 5" loading="lazy"><p>Memory 5 💕</p></div>
+<div class="photo-card"><img src="images/memory6.jpeg" alt="Our memory 6" loading="lazy"><p>Memory 6 💕</p></div>
+<div class="photo-card"><img src="images/memory7.jpeg" alt="Our memory 7" loading="lazy"><p>Memory 7 💕</p></div>
+<div class="photo-card"><img src="images/memory8.jpeg" alt="Our memory 8" loading="lazy"><p>Memory 8 💕</p></div>
+<div class="photo-card"><img src="images/memory9.jpeg" alt="Our memory 9" loading="lazy"><p>Memory 9 💕</p></div>
+<div class="photo-card"><img src="images/memory10.jpeg" alt="Our memory 10" loading="lazy"><p>Memory 10 💕</p></div>
+<div class="photo-card"><img src="images/memory11.jpeg" alt="Our memory 11" loading="lazy"><p>Memory 11 💕</p></div>
+<div class="photo-card"><img src="images/memory12.jpeg" alt="Our memory 12" loading="lazy"><p>Memory 12 💕</p></div>
+<div class="photo-card"><img src="images/memory13.jpeg" alt="Our memory 13" loading="lazy"><p>Memory 13 💕</p></div>
+<div class="photo-card"><img src="images/memory14.jpeg" alt="Our memory 14" loading="lazy"><p>Memory 14 💕</p></div>
+<div class="photo-card"><img src="images/memory15.jpeg" alt="Our memory 15" loading="lazy"><p>Memory 15 💕</p></div>
+</div>
+<div class="gallery-note">No matter how many memories we make, my favourite one is always the next one with you. 🥹❤️</div>
+<div class="navigation">
+<button onclick="previousSlide()">⬅ Previous</button>
+<button onclick="nextSlide()">Next Surprise ➜</button>
+</div>
+<div class="counter"></div>
+</section>
+
+<!-- SLIDE 3: REASONS -->
+
+<section class="slide">
+
+<h1>20 Reasons Why Bubu Loves Adu 💗</h1>
+
+<p>Click every heart to discover a reason! 🥺</p>
+
+<div id="reasons"></div>
+
+<div id="reasonText" class="card">
+Click a heart, my Adu! ❤️
+</div>
+
+<div class="navigation">
+
+<button onclick="previousSlide()">⬅ Previous</button>
+
+<button onclick="nextSlide()">Next Surprise ➜</button>
+
+</div>
+
+<div class="counter"></div>
+
+</section>
+
+
+<!-- SLIDE 4: LOVE LETTER -->
+
+<section class="slide">
+
+<h1>A Letter From Your Bubu 💌</h1>
+
+<div class="emoji">💌🌹</div>
+
+<button onclick="openLetter()">
+Open My Heart ❤️
+</button>
+
+<div id="letter" class="love-letter">
+
+<h2>My Dearest Aduuu! 🥹</h2>
+
+<p>
+
+My love Adu,
+
+I don't know how to explain
+how special you are to me.
+
+You make my life beautiful
+in ways you probably don't
+even realise.
+
+Your smile makes me happy.
+
+Your messages make my day.
+
+Your presence makes everything
+feel a little more beautiful.
+
+I know we aren't perfect.
+
+Sometimes we fight,
+sometimes we misunderstand
+each other and sometimes
+we hurt each other.
+
+But please remember one thing...
+
+Even on our difficult days,
+my heart still chooses you.
+
+I want to grow with you,
+laugh with you,
+travel with you,
+and make thousands of memories.
+
+I don't need a perfect love story.
+
+I just want OUR story.
+
+Thank you for being my Adu.
+
+I LOVE YOU SO MUCH! ❤️
+
+Forever your Bubu. 💋
+
+</p>
+
+</div>
+
+<div class="navigation">
+
+<button onclick="previousSlide()">⬅ Previous</button>
+
+<button onclick="nextSlide()">Next Surprise ➜</button>
+
+</div>
+
+<div class="counter"></div>
+
+</section>
+
+
+<!-- SLIDE 5: PROMISES -->
+
+<section class="slide">
+
+<h1>Our 2027 Promises 💍</h1>
+
+<div class="emoji">🧸💞🐼</div>
+
+<div class="card">
+
+<p>
+
+❤️ I promise to love you more every day.
+
+<br><br>
+
+❤️ I promise to understand you.
+
+<br><br>
+
+❤️ I promise to support your dreams.
+
+<br><br>
+
+❤️ I promise to make you smile.
+
+<br><br>
+
+❤️ I promise to create beautiful memories.
+
+<br><br>
+
+❤️ I promise to hold your hand
+in difficult times.
+
+<br><br>
+
+❤️ I promise to never stop choosing us.
+
+<br><br>
+
+❤️ I promise to be your Bubu forever.
+
+</p>
+
+<h2>Forever Together, Adu! 🥹</h2>
+
+</div>
+
+<div class="navigation">
+
+<button onclick="previousSlide()">⬅ Previous</button>
+
+<button onclick="nextSlide()">Next Surprise ➜</button>
+
+</div>
+
+<div class="counter"></div>
+
+</section>
+
+
+<!-- SLIDE 6: HUGS AND KISSES -->
+
+<section class="slide">
+
+<h1>Special Love Delivery For Adu 💋</h1>
+
+<div class="emoji">🧸 🤗 🐼</div>
+
+<div class="card">
+
+<h2>Do You Need A Hug?</h2>
+
+<button onclick="hug()">
+Click For A Big Hug 🤗
+</button>
+
+<h2 id="hugText"></h2>
+
+<hr style="border:1px solid pink;margin:20px">
+
+<h2>One Kiss For My Adu!</h2>
+
+<button onclick="kiss()">
+Send Me A Kiss 💋
+</button>
+
+<h2 id="kissText"></h2>
+
+</div>
+
+<div class="navigation">
+
+<button onclick="previousSlide()">⬅ Previous</button>
+
+<button onclick="nextSlide()">Next Surprise ➜</button>
+
+</div>
+
+<div class="counter"></div>
+
+</section>
+
+
+<!-- SLIDE 7: QUIZ -->
+
+<section class="slide">
+
+<h1>How Well Do You Know Your Bubu? 😏</h1>
+
+<div class="emoji">🥰💗</div>
+
+<div class="card">
+
+<h2>Question 1</h2>
+
+<p>Who is the cutest person in the world?</p>
+
+<button onclick="answer('Your Bubu, obviously! 😂❤️')">
+My Bubu!
+</button>
+
+<h2>Question 2</h2>
+
+<p>Who loves you the most?</p>
+
+<button onclick="answer('Your BUBUUUU! 🥹💕')">
+Your Bubu!
+</button>
+
+<h2>Question 3</h2>
+
+<p>Will you stay with Bubu in 2027?</p>
+
+<button onclick="answer('Forever and always, Adu! 💍❤️')">
+YES FOREVER!
+</button>
+
+<div id="quizAnswer"></div>
+
+</div>
+
+<div class="navigation">
+
+<button onclick="previousSlide()">⬅ Previous</button>
+
+<button onclick="nextSlide()">Final Surprise ➜</button>
+
+</div>
+
+<div class="counter"></div>
+
+</section>
+
+
+<!-- SLIDE 8: FINAL SURPRISE -->
+
+<section class="slide final">
+
+<div class="big-heart">💗</div>
+
+<h1>Happy New Year My Aduuu!</h1>
+
+<div class="emoji">🧸💋🐼</div>
+
+<div class="card">
+
+<h2>My One And Only ❤️</h2>
+
+<p>
+
+Dear Adu,
+
+Thank you for being part
+of my life.
+
+I don't want a perfect 2027.
+
+I just want a 2027 filled with YOU.
+
+More hugs.
+
+More kisses.
+
+More laughter.
+
+More silly fights.
+
+More beautiful memories.
+
+I wish I could hug you right now
+and tell you how much you
+mean to me.
+
+No matter what happens,
+I hope we keep growing
+and choosing each other.
+
+You are my today,
+my tomorrow,
+and my favourite forever.
+
+I LOVE YOU SO MUCH, ADU! 🥹❤️
+
+</p>
+
+<h1>YOUR BUBU FOREVER! 💍</h1>
+
+</div>
+
+<button onclick="fireworks()">
+One Last Surprise 🎆
+</button>
+
+<h2 id="finalMessage"></h2>
+
+<div class="navigation">
+
+<button onclick="previousSlide()">⬅ Previous</button>
+
+</div>
+
+<div class="counter"></div>
+
+</section>
+
+
+<footer>
+
+<h2>Made With Endless Love ❤️</h2>
+
+<p>Only for my favourite Adu 🧸</p>
+
+<p>Forever Bubu & Adu 💗</p>
+
+</footer>
+
+
+<script>
+
+
+// SLIDE NAVIGATION
+
+let currentSlide = 0;
+
+const slides = document.querySelectorAll(".slide");
+
+function showSlide(index) {
+
+    slides.forEach(slide => {
+        slide.classList.remove("active");
+    });
+
+    slides[index].classList.add("active");
+
+    slides.forEach(slide => {
+
+        const counter = slide.querySelector(".counter");
+
+        if(counter) {
+            counter.innerHTML =
+            `❤️ ${index + 1} / ${slides.length} ❤️`;
+        }
+
+    });
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+}
+
+function nextSlide() {
+
+    if(currentSlide < slides.length - 1) {
+
+        currentSlide++;
+
+        showSlide(currentSlide);
+
+    }
+
+}
+
+function previousSlide() {
+
+    if(currentSlide > 0) {
+
+        currentSlide--;
+
+        showSlide(currentSlide);
+
+    }
+
+}
+
+showSlide(currentSlide);
+
+
+// FLOATING HEARTS
+
+function createHeart() {
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    heart.innerHTML =
+    ["❤️","💕","💗","💖","💘","🌸"][
+        Math.floor(Math.random()*6)
+    ];
+
+    heart.style.left = Math.random()*100 + "vw";
+
+    heart.style.animationDuration =
+    (4 + Math.random()*5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(),9000);
+
+}
+
+setInterval(createHeart,500);
+
+
+// 20 REASONS WHY BUBU LOVES ADU
+
+const reasons = [
+
+"Because your smile makes my day beautiful. ❤️",
+
+"Because you make me happy.",
+
+"Because you are my favourite person.",
+
+"Because I love talking to you.",
+
+"Because you understand me.",
+
+"Because you make me feel special.",
+
+"Because your hugs are magical.",
+
+"Because you make me laugh.",
+
+"Because you are my comfort person.",
+
+"Because you are my favourite notification.",
+
+"Because you support me.",
+
+"Because I love your little habits.",
+
+"Because you make ordinary days special.",
+
+"Because you are precious to me.",
+
+"Because I love spending time with you.",
+
+"Because you make my heart smile.",
+
+"Because you are my cutest Dudu.",
+
+"Because I want a future with you.",
+
+"Because I feel lucky to have you.",
+
+"Because YOU are my Adu! 🥹❤️"
+
+];
+
+const reasonContainer =
+document.getElementById("reasons");
+
+reasons.forEach((reason,index) => {
+
+    const btn = document.createElement("button");
+
+    btn.innerHTML = "💗 " + (index+1);
+
+    btn.onclick = () => {
+
+        document.getElementById("reasonText").innerHTML =
+
+        `<h2>Reason ${index+1} ❤️</h2>
+        <p>${reason}</p>`;
+
+    };
+
+    reasonContainer.appendChild(btn);
+
+});
+
+
+// LOVE LETTER
+
+function openLetter() {
+
+    document.getElementById("letter")
+    .classList.toggle("show");
+
+}
+
+
+// VIRTUAL HUG
+
+function hug() {
+
+    document.getElementById("hugText").innerHTML =
+
+    "A big warm hug from your Bubu to her Aduuu! 🧸🤗❤️";
+
+}
+
+
+// VIRTUAL KISS
+
+function kiss() {
+
+    document.getElementById("kissText").innerHTML =
+
+    "Muaaaaaah! 💋💋💋 Unlimited kisses for my Adu!";
+
+}
+
+
+// LOVE QUIZ
+
+function answer(message) {
+
+    document.getElementById("quizAnswer").innerHTML =
+
+    `<h2 style="margin-top:20px">${message}</h2>`;
+
+}
+
+
+// FINAL SURPRISE
+
+function fireworks() {
+
+    document.getElementById("finalMessage").innerHTML =
+
+    "🎆 Aduuu! Your Bubu loves you infinity times! You are my favourite blessing. I want you in every New Year of my life! ❤️🥹";
+
+    for(let i=0;i<40;i++) {
+
+        setTimeout(createHeart,i*100);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
